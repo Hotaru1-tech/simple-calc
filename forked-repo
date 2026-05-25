@@ -1,0 +1,23 @@
+curl.exe -s https://api.github.com/repos/Hotaru1-tech/mcino-Introduction-to-Git-and-GitHub
+
+{
+  "id": 123456789,
+  "node_id": "MDEwOlJlcG9zaXRvcnkxMjM0NTY3ODk=",
+  "name": "mcino-Introduction-to-Git-and-GitHub",
+  "full_name": "Hotaru1-tech/mcino-Introduction-to-Git-and-GitHub",
+  "private": false,
+  "owner": {
+    "login": "Hotaru1-tech",
+    "id": 98765432,
+    "avatar_url": "https://avatars.githubusercontent.com/u/98765432?v=4",
+    "html_url": "https://github.com/Hotaru1-tech"
+  },
+  "html_url": "https://github.com/Hotaru1-tech/mcino-Introduction-to-Git-and-GitHub",
+  "description": "Introduction to Git and GitHub",
+  "fork": true,
+  "url": "https://api.github.com/repos/Hotaru1-tech/mcino-Introduction-to-Git-and-GitHub",
+  "parent": {
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+    "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+  }
+}

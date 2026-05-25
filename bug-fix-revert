@@ -1,0 +1,28 @@
+curl.exe -s https://api.github.com/repos/Hotaru1-tech/mcino-Introduction-to-Git-and-GitHub/pulls
+
+[
+  {
+    "url": "https://api.github.com/repos/Hotaru1-tech/mcino-Introduction-to-Git-and-GitHub/pulls/1",
+    "id": 111222333,
+    "number": 1,
+    "state": "open",
+    "title": "Fix typo in README",
+    "user": {
+      "login": "Hotaru1-tech"
+    },
+    "head": {
+      "label": "Hotaru1-tech:bug-fix-typo",
+      "ref": "bug-fix-typo",
+      "repo": {
+        "full_name": "Hotaru1-tech/mcino-Introduction-to-Git-and-GitHub"
+      }
+    },
+    "base": {
+      "label": "ibm-developer-skills-network:main",
+      "ref": "main",
+      "repo": {
+        "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+      }
+    }
+  }
+]
